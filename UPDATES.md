@@ -2,6 +2,12 @@
 
 [Product overview](README.md) · [Contact the team](https://ezdocrm.com/#contact)
 
+## December 19, 2026 · Invitations and help
+
+- Use a direct invitation to [set up your company](GETTING-STARTED.md) without submitting a second application.
+- Read the [terms](https://ezdocrm.com/terms) and choose whether to allow optional masked replays and heatmaps during setup.
+- Open **?** to report a problem or ask a question. Save the reference number for follow-up.
+
 ## December 19, 2026 · Early access
 
 - Explore the [interactive demo](https://ezdocrm.com/#product) without signing in. Move sample deals, plan calls and compare one-time and monthly amounts.

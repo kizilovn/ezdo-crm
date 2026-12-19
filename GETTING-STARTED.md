@@ -2,13 +2,27 @@
 
 [Back to the overview](README.md) · [Sign in](https://ezdocrm.com/login)
 
-## Request a workspace
+## Get access
 
-Choose **Request access** on [ezdocrm.com](https://ezdocrm.com/). Enter your name, company and work email. Use an address you can access.
+**If you have an invitation**, open the link in that email. Your request is already approved. You can skip the application on the website.
 
-Open the verification email, follow the setup link and choose a password. You can add an authenticator app during setup. Keep your password and one-time codes private.
+**If you’re applying on your own**, choose **Request access** on [ezdocrm.com](https://ezdocrm.com/). Enter your name, company and work email. Review and accept the [Terms of Service](https://ezdocrm.com/terms) before submitting. Our team reviews each application. You can finish setup while you wait.
 
-Our team reviews each request. Email verification and team approval can happen in either order. Once both are complete, you can sign in as the administrator of your new company workspace.
+## Verify your work email and set up your company
+
+1. Open the latest setup link from EZDo CRM. The work email on the form is the address that will become the administrator’s login. If it is wrong, ask for help before proceeding.
+2. Enter your full name, company name, business address, phone number and website.
+3. Choose a password and enter it again. To add two-step verification, choose **Add two-step verification** and follow the instructions in your authenticator app.
+4. Review the terms and the [privacy notice](https://ezdocrm.com/privacy). Accept the terms to continue. You can separately choose whether to allow Microsoft Clarity heatmaps and masked session replays. Leaving this option off does not affect access.
+5. Choose **Save password** to verify your email and finish setup. An invitation lets you sign in immediately. For a website application, sign in once your request is approved.
+
+To change the optional analytics setting later, save any work in progress, then open **? → Privacy settings** in your workspace.
+
+## Ask for help
+
+Choose **?** on the screen where you need help. Pick a question or a problem, describe what you expected and what happened, then save the reference number. The form includes the name of the screen. Leave out passwords, security codes and customer records.
+
+Authorized staff can open a time-limited support session for quality checks, troubleshooting and technical assistance. Sessions start in view-only mode by default. Editing requires a separate confirmation. We log support access.
 
 ## Start with one opportunity
 
@@ -27,4 +41,4 @@ Your company starts with an empty workspace. The sample records from the public 
 
 **I have a question before applying.** Use [Contact](https://ezdocrm.com/#contact). Sending a question does not open an account or subscribe you to marketing.
 
-[Privacy](https://ezdocrm.com/privacy) · [Explore the demo](DEMO.md)
+[Terms](https://ezdocrm.com/terms) · [Privacy](https://ezdocrm.com/privacy) · [Explore the demo](DEMO.md)

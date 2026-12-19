@@ -22,15 +22,15 @@ The example uses a sample command with a text transcript. Your microphone stays 
 
 | | Interactive demo | Early access workspace |
 | --- | --- | --- |
-| Getting in | Open the website without signing up | Request access and verify your email. Our team reviews each application. |
+| Getting in | Open the website without signing up | Apply for review or use a direct invitation. Verify your email and finish setup. |
 | Records | Sample contacts, deals and projects | Start with an empty workspace for your company |
 | Sales tools | Try a pipeline, recurring deal values and follow-ups | Manage companies, contacts, deals and follow-ups |
 | Preview features | Try the guided assistant, projects and analytics | Availability varies during early access |
 
 ## Get help
 
-Use [Contact](https://ezdocrm.com/#contact) for product questions or feedback. Use **Request access** on [ezdocrm.com](https://ezdocrm.com/) to apply for a workspace. Please keep passwords, verification codes and customer records out of public posts.
+Choose **?** during setup or in your workspace to ask a question or report a problem. Save the reference number you receive. You can also use [Contact](https://ezdocrm.com/#contact) for product questions. Use **Request access** on [ezdocrm.com](https://ezdocrm.com/) to apply for a workspace. Please keep passwords, verification codes and customer records out of public posts.
 
 This repository contains customer guides and product updates. EZDo CRM runs in your browser. There is nothing to install.
 
-[EZDo CRM](https://ezdocrm.com/) · [Sign in](https://ezdocrm.com/login) · [Privacy](https://ezdocrm.com/privacy) · A product by [KizilCo](https://www.kizilco.com/)
+[EZDo CRM](https://ezdocrm.com/) · [Sign in](https://ezdocrm.com/login) · [Terms](https://ezdocrm.com/terms) · [Privacy](https://ezdocrm.com/privacy) · A product by [KizilCo](https://www.kizilco.com/)

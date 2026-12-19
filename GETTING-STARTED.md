@@ -20,13 +20,17 @@ To change the optional analytics setting later, save any work in progress, then 
 
 ## Ask for help
 
-Choose **?** on the screen where you need help. Pick a question or a problem, describe what you expected and what happened, then save the reference number. The form includes the name of the screen. Leave out passwords, security codes and customer records.
+On [the website](https://ezdocrm.com/), select **Chat** for KizilCo support through Shopify Inbox. Your original tab stays open. If needed, choose **Chat** on the KizilCo page. During setup or inside the CRM, choose **?** on the screen where you need help. Pick a question or a problem, describe what you expected and what happened, then save the reference number. The form includes the name of the screen. Leave out passwords, security codes and customer records.
 
 Authorized staff can open a time-limited support session for quality checks, troubleshooting and technical assistance. Sessions start in view-only mode by default. Editing requires a separate confirmation. We log support access.
 
-## Start with one opportunity
+## Explore the examples
 
-Your company starts with an empty workspace. The sample records from the public demo stay in the demo.
+After activation, a new account opens in practice mode. Try moving a deal in **Pipeline**, review a company’s activity history in **Companies**, look up the person in **Contacts** and find their next call in **Follow-ups**. Compare a one-time project with a recurring contract. Use fictional information while practicing.
+
+Choose **Use my workspace** to start saving your own records. Your choice is remembered. Choose **Explore examples** to practice again. Your changes to the examples disappear when you leave practice mode or reload the page. Your company’s own records stay separate.
+
+## Start with one opportunity
 
 1. Add a company and a contact.
 2. Create a deal, enter its value and choose a stage.

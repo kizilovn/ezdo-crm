@@ -2,6 +2,11 @@
 
 [Product overview](README.md) · [Contact the team](https://ezdocrm.com/#contact)
 
+## December 19, 2026 · Practice with sample records
+
+- New accounts can [explore the four sales views](GETTING-STARTED.md#explore-the-examples) with fictional companies, contacts, deals and follow-ups. Changes to the examples reset when you switch back or reload.
+- Choose **Chat** on the [website](https://ezdocrm.com/) for help through KizilCo’s Shopify Inbox. Use **Contact** for an email response. Inside the CRM, **?** still opens the help form.
+
 ## December 19, 2026 · Invitations and help
 
 - Use a direct invitation to [set up your company](GETTING-STARTED.md) without submitting a second application.

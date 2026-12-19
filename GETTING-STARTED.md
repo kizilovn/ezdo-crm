@@ -16,11 +16,11 @@
 4. Review the terms and the [privacy notice](https://ezdocrm.com/privacy). Accept the terms to continue. You can separately choose whether to allow Microsoft Clarity heatmaps and masked session replays. Leaving this option off does not affect access.
 5. Choose **Save password** to verify your email and finish setup. An invitation lets you sign in immediately. For a website application, sign in once your request is approved.
 
-To change the optional analytics setting later, save any work in progress, then open **? → Privacy settings** in your workspace.
+To change the optional analytics setting later, save any work in progress, then open **Virtual Assistant → Privacy settings** in your workspace.
 
 ## Ask for help
 
-On [the website](https://ezdocrm.com/), select **Chat** for KizilCo support through Shopify Inbox. Your original tab stays open. If needed, choose **Chat** on the KizilCo page. During setup or inside the CRM, choose **?** on the screen where you need help. Pick a question or a problem, describe what you expected and what happened, then save the reference number. The form includes the name of the screen. Leave out passwords, security codes and customer records.
+On [the website](https://ezdocrm.com/), select **Chat** for KizilCo support through Shopify Inbox. Your original tab stays open. If needed, choose **Chat** on the KizilCo page. During setup or inside the CRM, choose **Virtual Assistant** on the screen where you need help. Pick a question or a problem, describe what you expected and what happened, then select **Send to support**. Save the reference number. The form includes the name of the screen. Leave out passwords, security codes and customer records.
 
 Authorized staff can open a time-limited support session for quality checks, troubleshooting and technical assistance. Sessions start in view-only mode by default. Editing requires a separate confirmation. We log support access.
 

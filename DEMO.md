@@ -24,6 +24,6 @@ Open **Contacts** and choose a person. Update **Next call** on an open deal, sav
 
 ## Explore the other views
 
-In **Projects**, check off a sample task. In **Analytics**, compare deal totals by stage. In **AI Assistant**, try the guided voice example and review the draft. These are previews. The tools available in early access can differ.
+In **Projects**, check off a sample task. In **Analytics**, compare deal totals by stage. In **Virtual Assistant**, try the guided voice example and review the draft. These are previews. The tools available in early access can differ.
 
 [Apply for a workspace](https://ezdocrm.com/) · [Ask a question](https://ezdocrm.com/#contact)

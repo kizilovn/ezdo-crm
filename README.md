@@ -29,7 +29,7 @@ The example uses a sample command with a text transcript. Your microphone stays 
 
 ## Get help
 
-On the website, choose **Chat** to open Shopify Inbox on KizilCo. If the panel is closed, select **Chat** in the corner. Choose **?** during account setup or in your workspace to ask a question or report a problem. Save the reference number you receive. You can also use [Contact](https://ezdocrm.com/#contact) for product questions. Use **Request access** on [ezdocrm.com](https://ezdocrm.com/) to apply for a workspace. Please keep passwords, verification codes and customer records out of public posts.
+On the website, choose **Chat** to open Shopify Inbox on KizilCo. If the panel is closed, select **Chat** in the corner. Choose **Virtual Assistant** in the lower right during account setup or in your workspace to ask a question or report a problem. Save the reference number you receive. You can also use [Contact](https://ezdocrm.com/#contact) for product questions. Use **Request access** on [ezdocrm.com](https://ezdocrm.com/) to apply for a workspace. Please keep passwords, verification codes and customer records out of public posts.
 
 This repository contains customer guides and product updates. EZDo CRM runs in your browser. There is nothing to install.
 
